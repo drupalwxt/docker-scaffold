@@ -1,5 +1,5 @@
-# https://github.com/docker-library/drupal/blob/master/11.3/php8.4/fpm-alpine3.23/Dockerfile
-FROM drupal:11.3.22-php8.4-fpm-alpine3.24
+# https://github.com/docker-library/drupal/blob/master/11.4/php8.4/fpm-alpine3.24/Dockerfile
+FROM drupal:11.4.15-php8.4-fpm-alpine3.24
 
 ARG SSH_PRIVATE_KEY
 ARG GIT_USERNAME
@@ -61,7 +61,7 @@ RUN mkdir -p /usr/src/php/ext/redis \
 
 # Composer recommended settings
 ENV COMPOSER_ALLOW_SUPERUSER 1
-ENV COMPOSER_VERSION 2.9.5
+ENV COMPOSER_VERSION 2.11.4
 ENV COMPOSER_MEMORY_LIMIT -1
 ENV COMPOSER_EXIT_ON_PATCH_FAILURE 1
 

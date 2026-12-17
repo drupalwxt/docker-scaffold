@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 11.4.x-openshift
+
+- Base image is now `drupal:11.4.15-php8.4-fpm-alpine3.24`
+- Composer is upgraded from 2.9.5 to 2.11.4
+
 ## 11.1.x
 
 - TBD

@@ -1,4 +1,4 @@
-# https://github.com/drupalwxt/docker-scaffold/blob/11.2.x/Dockerfile
+# https://github.com/drupalwxt/docker-scaffold/blob/11.4.x-openshift/Dockerfile
 ARG BASE_IMAGE
 FROM $BASE_IMAGE as src
 
