@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 11.4.x
+
+- Base image is now `drupal:11.4.15-php8.4-fpm-alpine3.24`
+- Composer is upgraded from 2.4.4 to 2.11.4; you may see new warnings or failures from `composer audit` and plugin trust checks, so review your `composer.json` `allow-plugins` and audit settings
+
 ## 11.1.x
 
 - TBD
